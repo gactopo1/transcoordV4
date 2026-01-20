@@ -1,0 +1,30 @@
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+        
+.contenedor{
+    display: flex;
+    margin-top: 2px;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}
+
+#encabezado{
+    flex: 0 1 auto;
+    background: white;
+    margin-top: 5px;
+    padding-left: 10px;
+}
+
+#hoja{
+    flex: 1 1 auto;
+    overflow: auto;
+    background: white;
+    margin-top: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 100%;
+}

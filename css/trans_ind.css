@@ -1,0 +1,287 @@
+.contenedor{
+    display: flex;
+    margin-top: 2px;
+}
+.separador{
+    height: 5px;
+}
+.av{
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.formulario{
+    display: none;
+}
+
+.origen{
+    flex: 1;
+    background: white;
+    margin-top: 5px;
+    margin-right: 5px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.destino{
+    flex: 1;
+    background: white;
+    margin-top: 5px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.subtitulo{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:large;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+}
+
+.ancho100{
+    width: 100px;
+    display: inline-block;
+}
+
+.ancho120{
+    width: 120px;
+    display: inline-block;
+}
+
+.ancho200{
+    width: 200px;
+    display: inline-block;
+}
+
+.ancho300{
+    width: 300px;
+    display:inline-block;
+}
+
+.ancho400{
+    width: 400px;
+    display: inline-block;
+}
+
+.alto25{
+    height: 30px;
+}
+
+.select_boton{
+    display:inline-block;
+}
+
+.boton-redondo {
+  border-radius: 20px;
+  background-color: rgb(207, 228, 241);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  color: black;
+  border: none;
+  padding: 5px 5px;
+  font-size: 12px;
+}
+
+.boton-redondo10 {
+  border-radius: 20px;
+  background-color: rgb(207, 228, 241);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  color: black;
+  border: none;
+  padding: 3px 3px;
+  font-size: 10px;
+}
+
+.barra_botones{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    height: 40px;
+    background: white;
+    margin-top: 5px;
+}
+
+.close {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.linea-divisoria{
+    border-top: 1px solid lightsteelblue;
+    margin-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.dataform{
+    flex: 1;
+}
+
+.labelinput{
+    margin-bottom: 5px;
+}
+.imput{
+    background-color: snow;
+    border-width: 1px;
+    border-color: lightgray;
+}
+
+.label{
+    margin-right: 5px;
+}
+
+/*
+#datumO{
+    display:none;
+}
+#datumD{
+    display:none;
+}*/
+
+#boton_sis_o:hover{
+    background-color: grey;
+    color: white;
+}
+#boton_sis_d:hover{
+    background-color: grey;
+    color: white;
+}
+#boton_cerrar_ventana:hover{
+    background-color: grey;
+    color: white;
+}
+#div_boton_cerrar{
+    text-align: right;
+}
+
+#ventana{
+    display: none;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    position: fixed;
+    top: 20%;
+    left: 30%;
+    /*transform: translate(-50%, -50%);*/
+    cursor: default;
+    z-index: 1000;
+}
+
+#seltrans{
+    display: none;
+}
+
+#boton_cal_dir:hover {
+    background-color: grey;
+    color: white;
+}
+
+#boton_cal_inv:hover {
+    background-color: grey;
+    color: white;
+}
+#boton_archivo:hover {
+    background-color: grey;
+    color: white;
+}
+#boton_formatoD:hover{
+    background-color: grey;
+    color: white;
+}
+#boton_formatoO:hover{
+    background-color: grey;
+    color: white;
+}
+
+.titulodatos{
+    display: flex;
+    justify-content: center;
+}
+.labelcentro{
+    flex: 1; /* El label tomará todo el espacio disponible */
+    text-align: center
+}
+
+#boton_formatoD{
+    width: 100px;
+    margin-right: 5px;
+}
+
+#boton_formatoO{
+    width: 100px;
+    margin-right: 5px;
+}
+
+#geocen_Z_O{
+    display: none;
+}
+
+#geocen_Z_D{
+    display: none;
+}
+
+#archivoexcel{
+    display: none;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    margin-top: 5px;
+}
+
+#barra_archivo{
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+#boton_volver_archivo:hover{
+    background-color: grey;
+    color: white;
+}
+
+#boton_volver_archivo{
+    margin-left: 20px;
+}
+
+#boton_cal_archivo:hover{
+    background-color: grey;
+    color: white;
+}
+
+#boton_cal_archivo{
+    margin-left: 20px;
+    display: none;
+}
+
+.boton-redondo:hover{
+    background-color: grey;
+    color: white;
+}
+
+#lab_O_1{
+    margin-top: 10px;
+}
+
+#lab_D_1{
+    margin-top: 10px;
+}
+
+#selcoordO{
+    margin-bottom: 10px;
+}
+
+#selcoordD{
+    margin-bottom: 10px;
+}
+
+#boton_sis_o{
+    margin-left: 10px;
+}
+
+#boton_sis_d{
+    margin-left: 10px;
+}

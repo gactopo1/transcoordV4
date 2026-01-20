@@ -1,0 +1,109 @@
+.contenedor{
+    display: flex;
+    margin-top: 2px;
+}
+
+.itemlistaabm {
+    margin-top: 10px;
+}
+
+.itemlistaabm:hover{
+    background-color: grey; 
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.formulario{
+    display: none;
+}
+
+.subtitulo{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:large;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+}
+
+.linea-divisoria{
+    border-top: 1px solid lightsteelblue;
+    margin-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.labelinput{
+    margin-bottom: 5px;
+}
+.imput{
+    background-color: snow;
+    border-width: 1px;
+    border-color: lightgray;
+}
+
+.ancho100{
+    width: 100px;
+    display: inline-block;
+}
+
+.ancho120{
+    width: 120px;
+    display: inline-block;
+}
+
+.ancho400{
+    width: 400px;
+    display: inline-block;
+}
+
+.ancho300{
+    width: 300px;
+    display:inline-block;
+}
+
+.boton-redondo {
+  border-radius: 20px;
+  background-color: rgb(207, 228, 241);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  color: black;
+  border: none;
+  padding: 5px 5px;
+  font-size: 12px;
+}
+
+.barra_botones{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    height: 40px;
+    background: white;
+    margin-top: 5px;
+}
+
+
+#menuabm{
+    flex: 0 0 30%;
+    background: white;
+    margin-top: 5px;
+    margin-right: 5px;
+    padding-left: 10px;
+    padding-bottom: 20px;
+}
+#cuerpoabm{
+    flex: 0 0 70%;
+    background: white;
+    margin-top: 5px;
+    padding-left: 10px;
+    padding-bottom: 20px;
+}
+#listaabm{
+    list-style-type: none; /* Quita los puntos de la lista */
+    margin: 0;
+    padding-top: 10px;
+}
+
